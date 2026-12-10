@@ -1,0 +1,21 @@
+const scenes=[...document.querySelectorAll('.scene')];let current=0;
+const progress=document.getElementById('progress'),stepLabel=document.getElementById('stepLabel'),backBtn=document.getElementById('backBtn');
+function showScene(index){if(index<0||index>=scenes.length)return;scenes[current].classList.remove('active');current=index;scenes[current].classList.add('active');scenes[current].scrollTop=0;progress.style.width=((current+1)/scenes.length*100)+'%';stepLabel.textContent=String(current+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0');backBtn.style.display=current===0?'none':'block';}
+document.querySelectorAll('.next').forEach(b=>b.addEventListener('click',()=>showScene(current+1)));backBtn.addEventListener('click',()=>showScene(current-1));document.getElementById('restart').addEventListener('click',()=>showScene(0));
+const stars=document.getElementById('stars');for(let i=0;i<38;i++){let s=document.createElement('i');s.className='star';s.textContent=i%4===0?'✧':'·';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*13)+'px';s.style.animationDelay=(Math.random()*4)+'s';stars.appendChild(s)}
+const start=new Date(2007,11,24);function updateCounter(){const now=new Date();let y=now.getFullYear()-start.getFullYear(),m=now.getMonth()-start.getMonth();if(m<0){y--;m+=12}let cursor=new Date(start);cursor.setFullYear(cursor.getFullYear()+y);cursor.setMonth(cursor.getMonth()+m);if(cursor>now){m--;if(m<0){y--;m=11}cursor=new Date(start);cursor.setFullYear(cursor.getFullYear()+y);cursor.setMonth(cursor.getMonth()+m)}let remaining=Math.floor((now-cursor)/1000),d=Math.floor(remaining/86400);remaining%=86400;const h=Math.floor(remaining/3600);remaining%=3600;const min=Math.floor(remaining/60),s=remaining%60;document.getElementById('digits').innerHTML=[['лет',y],['месяцев',m],['дней',d],['часов',h],['минут',min],['секунд',s]].map(([l,v])=>`<div class="digit"><b>${String(v).padStart(2,'0')}</b><span>${l}</span></div>`).join('')}updateCounter();setInterval(updateCounter,1000);
+const candleRow=document.getElementById('candles');
+for(let i=0;i<5;i++){const candle=document.createElement('span');candle.className='candle';candle.innerHTML='<i class="flame"></i><i class="wick"></i>';candleRow.appendChild(candle)}
+const cakeStage=document.getElementById('cakeStage'),cakeHint=document.getElementById('cakeHint');
+const blowButton=document.getElementById('blowCandles'),blowProgress=document.getElementById('blowProgress');let blowTimer=null,blowStart=0,blowing=false;
+function blowCandles(){if(cakeStage.classList.contains('blown'))return;cakeStage.classList.add('blown');cakeHint.textContent='Желание загадано — пусть сбудется! ♡';blowButton.hidden=true;document.getElementById('relightCandles').hidden=false;}
+function stopBlowing(){if(!blowing)return;blowing=false;clearInterval(blowTimer);blowTimer=null;blowButton.classList.remove('holding');blowProgress.style.width='0%'}
+function startBlowing(e){if(cakeStage.classList.contains('blown'))return;e.preventDefault();if(blowing)return;blowing=true;blowStart=Date.now();blowButton.classList.add('holding');blowTimer=setInterval(()=>{const progress=Math.min(100,(Date.now()-blowStart)/1800*100);blowProgress.style.width=progress+'%';if(progress>=100){stopBlowing();blowCandles()}},25)}
+blowButton.addEventListener('pointerdown',startBlowing);blowButton.addEventListener('pointerup',stopBlowing);blowButton.addEventListener('pointercancel',stopBlowing);blowButton.addEventListener('pointerleave',stopBlowing);
+document.getElementById('relightCandles').addEventListener('click',()=>{cakeStage.classList.remove('blown');cakeHint.textContent='Загадай желание и задуй свечи ♡';blowButton.hidden=false;document.getElementById('relightCandles').hidden=true});
+
+const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage');
+document.querySelectorAll('#photoGallery figure img').forEach(img=>img.addEventListener('click',()=>{lightboxImage.src=img.src;lightbox.classList.add('open')}));
+document.getElementById('closeLightbox').addEventListener('click',()=>lightbox.classList.remove('open'));
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lightbox.classList.remove('open')});

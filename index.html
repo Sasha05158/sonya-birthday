@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17121d">
+<title>Your Special Day · Sonya</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div id="ambient"><div class="glow"></div><div class="glow"></div><div class="glow"></div><div id="stars"></div></div>
+<div class="progress" id="progress"></div><div class="step-label" id="stepLabel">01 / 05</div>
+<main>
+<section class="scene active" data-title="Your Special Day"><span class="decor d1">♡</span><span class="decor d2">✧</span><span class="decor d3">୨୧</span><span class="decor d4">♡</span>
+<div class="inner"><div class="kicker">a little love letter for you</div><h1>Your<br><span>Special Day</span></h1><div class="subtitle">Created with love, just for you</div><div class="rule"></div><button class="cta next">✧ &nbsp; Read my letter &nbsp; ✧</button></div></section>
+<section class="scene" data-title="A Letter For You"><div class="inner"><div class="kicker">from me, with all my love</div><h2>Happy Birthday</h2><div class="letter"><div class="to">To my dearest Sonya ♡</div><div id="letterText">Соня, с днём рождения! Желаю тебе побольше счастливых дней, классных планов и поводов смеяться. Пусть всё задуманное получается, а рядом всегда будут свои люди. Спасибо за наши общие моменты — впереди ещё много всего! Оставайся такой же чудесной. Люблю тебя и крепко обнимаю ♡ И да: сегодня калории в торте не считаются.</div></div><button class="cta next">Continue our story &nbsp; →</button></div></section>
+
+<section class="scene" data-title="Our Memories">
+  <div class="inner">
+    <div class="kicker">a tiny world captured in love</div>
+    <h2>Our Memories</h2>
+
+    <div class="gallery" id="photoGallery">
+
+      <figure><img src="assets/gallery/memory-01.jpg" alt="Наше воспоминание 1" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-02.jpg" alt="Наше воспоминание 2" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-03.jpg" alt="Наше воспоминание 3" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-04.jpg" alt="Наше воспоминание 4" loading="lazy"></figure>
+
+      <div class="gallery-caption">
+        Мы в детстве ♡
+        <small>маленькие, смешные и уже неразлучные</small>
+      </div>
+
+      <figure><img src="assets/gallery/memory-05.jpg" alt="Наше воспоминание 5" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-06.jpg" alt="Наше воспоминание 6" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-07.jpg" alt="Наше воспоминание 7" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-08.jpg" alt="Наше воспоминание 8" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-09.jpg" alt="Наше воспоминание 9" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-10.jpg" alt="Наше воспоминание 10" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-11.jpg" alt="Наше воспоминание 11" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-12.jpg" alt="Наше воспоминание 12" loading="lazy"></figure>
+
+    </div>
+
+    <div class="gallery-caption">
+      И столько всего впереди ♡
+      <small>наши моменты, которые хочется хранить</small>
+    </div>
+
+    <button class="cta next">Next memory &nbsp; →</button>
+  </div>
+</section>
+
+<section class="scene" data-title="A Moment For You">
+  <div class="inner">
+    <div class="kicker">make a wish, Sonya</div>
+    <h2>Торт для тебя</h2>
+
+    <div class="cake-stage" id="cakeStage" aria-label="Праздничный торт со свечами">
+      <div class="cake-glow"></div>
+      <div class="cake">
+        <div class="candles" id="candles"></div>
+        <div class="ogre-ears" aria-hidden="true"><i></i><i></i></div>
+        <div class="tier tier-top"><i class="icing-drip"></i></div>
+        <div class="tier tier-middle"><i class="icing-drip"></i><span class="ogre-face"><i class="eye left"></i><i class="eye right"></i><i class="nose"></i><i class="smile"></i></span></div>
+        <div class="tier tier-bottom"><i class="icing-drip"></i></div>
+        <div class="cake-plate"></div>
+      </div>
+      <div class="cake-sparkles">✧　♡　✧</div>
+    </div>
+    <p class="cake-hint" id="cakeHint">Загадай желание и задуй свечи ♡</p>
+    <button class="cta blow-button" id="blowCandles" aria-label="Нажмите и удерживайте, чтобы задуть свечи"><span class="blow-progress" id="blowProgress"></span><span class="blow-label">Удерживай, чтобы задуть</span></button>
+    <button class="cta relight" id="relightCandles" hidden>Зажечь снова ✨</button>
+
+    <button class="cta next">One last thing &nbsp; →</button>
+  </div>
+</section>
+
+<section class="scene" data-title="Together Since">
+  <div class="inner">
+    <div class="kicker">since the day you came into this world</div>
+    <h2>Us, always</h2>
+
+    <div class="subtitle">Мы вместе уже…</div>
+
+    <div class="counter-card">
+      <div class="digits" id="digits"></div>
+      <div class="subtitle">
+        С 24 декабря 2007 года · и навсегда в одной команде ♡
+      </div>
+    </div>
+
+    <div class="rule"></div>
+    <div class="subtitle">Happy 19th Birthday, Sonya</div>
+
+    <button class="cta" id="restart">↺ &nbsp; Перечитать историю</button>
+  </div>
+</section>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button id="closeLightbox" aria-label="Close">×</button>
+  <img id="lightboxImage" alt="Открытая фотография">
+</div>
+
+<button class="back" id="backBtn" style="display:none">← BACK</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
