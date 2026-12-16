@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17121d">
+<title>Your Special Day · Sonya</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="intro-video" id="introVideo">
+  <video id="introClip" playsinline preload="auto" src="assets/intro.mp4"></video>
+  <div class="intro-shade"></div>
+  <button class="intro-sound" id="introSound" type="button">Начать видео ▶</button>
+</div>
+<div id="ambient"><div class="glow"></div><div class="glow"></div><div class="glow"></div><div id="stars"></div></div>
+<div class="progress" id="progress"></div><div class="step-label" id="stepLabel">01 / 05</div>
+<main>
+<section class="scene active" data-title="Your Special Day"><span class="decor d1">♡</span><span class="decor d2">✧</span><span class="decor d3">୨୧</span><span class="decor d4">♡</span>
+<div class="inner"><div class="kicker">a little love letter for you</div><h1>Your<br><span>Special Day</span></h1><div class="subtitle">Created with love, just for you</div><div class="rule"></div><button class="cta next">✧ &nbsp; Читать поздравление &nbsp; ✧</button></div></section>
+<section class="scene" data-title="A Letter For You"><div class="inner"><div class="kicker">from me, with all my love</div><h2>Happy Birthday</h2><div class="letter"><div class="to">To my dearest Sonya ♡</div><div id="letterText">Соня, с днём рождения! Желаю тебе побольше счастливых дней, классных планов и поводов смеяться. Пусть всё задуманное получается, а рядом всегда будут свои люди. Спасибо за наши общие моменты — впереди ещё много всего! Оставайся такой же чудесной. Люблю тебя и крепко обнимаю ♡ И да: сегодня калории в торте не считаются.</div></div><button class="cta next">Продолжить нашу историю &nbsp; →</button></div></section>
+
+<section class="scene" data-title="Our Memories">
+  <div class="inner">
+    <div class="kicker">a tiny world captured in love</div>
+    <h2>Our Memories</h2>
+
+    <div class="gallery" id="photoGallery">
+
+      <figure><img src="assets/gallery/memory-01.jpg" alt="Наше воспоминание 1" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-02.jpg" alt="Наше воспоминание 2" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-03.jpg" alt="Наше воспоминание 3" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-04.jpg" alt="Наше воспоминание 4" loading="lazy"></figure>
+
+      <div class="gallery-caption">
+        Мы в детстве ♡
+        <small>маленькие, смешные и уже неразлучные</small>
+      </div>
+
+      <figure><img src="assets/gallery/memory-05.jpg" alt="Наше воспоминание 5" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-06.jpg" alt="Наше воспоминание 6" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-07.jpg" alt="Наше воспоминание 7" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-08.jpg" alt="Наше воспоминание 8" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-09.jpg" alt="Наше воспоминание 9" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-10.jpg" alt="Наше воспоминание 10" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-11.jpg" alt="Наше воспоминание 11" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-12.jpg" alt="Наше воспоминание 12" loading="lazy"></figure>
+
+    </div>
+
+    <div class="gallery-caption">
+      И столько всего впереди ♡
+      <small>наши моменты, которые хочется хранить</small>
+    </div>
+
+    <button class="cta next">Следующее воспоминание &nbsp; →</button>
+  </div>
+</section>
+
+<section class="scene" data-title="Together Since">
+  <div class="inner">
+    <div class="kicker">ONE DATE, OUR STORY</div>
+    <div class="memory-calendar" id="memoryCalendar">
+      <div class="calendar-month">Декабрь <span>2007</span></div>
+      <div class="calendar-grid calendar-week"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span></div>
+      <div class="calendar-grid calendar-days" id="calendarDays"></div>
+      <p class="calendar-hint">Нажми на сердечко ♡</p>
+    </div>
+    <div class="counter-reveal" id="counterReveal" hidden>
+      <h2>Us, always</h2>
+      <div class="subtitle">Мы вместе уже…</div>
+      <div class="counter-card"><div class="digits" id="digits"></div><div class="subtitle">С 24 декабря 2007 года · и навсегда вместе ♡</div></div>
+      <div class="subtitle">Happy 19th Birthday, Sonya</div>
+      <button class="cta next">Дальше к фактам &nbsp; →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene facts-scene" data-title="10 невероятных фактов">
+  <div class="inner facts-inner">
+    <header class="facts-heading"><strong>10</strong><div>Невероятных<br>фактов <span>о тебе</span></div></header>
+    <div class="facts-grid">
+      <article class="fact"><b>01</b><p>С тобой можно быть собой, не бояться осуждения и неловких пауз.</p></article>
+      <article class="fact"><b>02</b><p>Ты умеешь слушать. После разговора с тобой становится легче, даже если ты ничего не советовала.</p></article>
+      <article class="fact"><b>03</b><p>У тебя золотое чувство юмора и талант поднять настроение даже в хаосе.</p></article>
+      <article class="fact"><b>04</b><p>Ты умеешь быть доброй и твёрдой, любить других и не забывать о себе.</p></article>
+      <article class="fact"><b>05</b><p>Ты видишь во мне больше, чем я сама. Рядом с тобой я сильнее верю в себя.</p></article>
+      <article class="fact"><b>06</b><p>Ты помнишь мелочи: что я рассказывала, что люблю и что для меня важно. Это дорогого стоит.</p></article>
+      <article class="fact"><b>07</b><p>Даже если мы долго не видимся, между нами нет неловкости — будто виделись вчера.</p></article>
+      <article class="fact"><b>08</b><p>С тобой можно смеяться до боли в животе, даже если шутка совсем не удалась.</p></article>
+      <article class="fact"><b>09</b><p>У нас редкий дар — понимать друг друга даже на расстоянии.</p></article>
+      <article class="fact"><b>10</b><p>Каждая минута с тобой особенная. Люблю тебя!</p></article>
+    </div>
+    <button class="cta next">Продолжить нашу историю &nbsp; →</button>
+  </div>
+</section>
+
+<section class="scene mosaic-scene" data-title="Мемы, с которыми ты ассоциируешься">
+  <div class="inner mosaic-inner">
+    <div class="kicker">A LITTLE COLLECTION JUST FOR YOU</div>
+    <h2>Мемы, с которыми<br><span class="mosaic-title-accent">ты ассоциируешься</span></h2>
+    <div class="mosaic meme-mosaic">
+      <figure><img src="assets/memes/meme-01.jpg" alt="Мем: персонаж на закате" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-02.jpg" alt="Мем с удивлённым котом" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-03.jpg" alt="Мем со Шреком" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-04.jpg" alt="Мем с котёнком" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-05.jpg" alt="Мем с зелёным персонажем" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-06.jpg" alt="Мем с обезьянкой" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-07.jpg" alt="Мем с котом" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-08.jpg" alt="Мем с сонным лицом" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-09.jpg" alt="Мем с эффектным появлением" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-10.jpg" alt="Мем с хитрой улыбкой" loading="lazy"></figure>
+      <figure><img src="assets/memes/meme-11.jpg" alt="Мем с расслабленным героем" loading="lazy"></figure>
+    </div>
+    <button class="cta next">Идём дальше &nbsp; →</button>
+  </div>
+</section>
+<section class="scene" data-title="A Moment For You">
+  <div class="inner">
+    <div class="kicker">make a wish, Sonya</div>
+    <h2>Торт для тебя</h2>
+
+    <div class="cake-stage" id="cakeStage" aria-label="Праздничный торт со свечами">
+      <div class="cake-glow"></div>
+      <div class="cake">
+        <div class="candles" id="candles"></div>
+        <div class="ogre-ears" aria-hidden="true"><i></i><i></i></div>
+        <div class="tier tier-top"><i class="icing-drip"></i></div>
+        <div class="tier tier-middle"><i class="icing-drip"></i><span class="ogre-face"><i class="eye left"></i><i class="eye right"></i><i class="nose"></i><i class="smile"></i></span></div>
+        <div class="tier tier-bottom"><i class="icing-drip"></i></div>
+        <div class="cake-plate"></div>
+      </div>
+      <div class="cake-sparkles">✧　♡　✧</div>
+    </div>
+    <p class="cake-hint" id="cakeHint">Загадай желание и задуй свечи ♡</p>
+    <button class="cta blow-button" id="blowCandles" aria-label="Нажмите и удерживайте, чтобы задуть свечи"><span class="blow-progress" id="blowProgress"></span><span class="blow-label">Удерживай, чтобы задуть</span></button>
+    <button class="cta relight" id="relightCandles" hidden>Зажечь снова ✨</button>
+
+    <button class="cta next">И напоследок &nbsp; →</button>
+  </div>
+</section>
+
+
+<section class="scene ending-scene" data-title="Our Story">
+  <div class="love-rain" aria-hidden="true">
+    <div class="love-rain-column rain-one"><span>I LOVE YOU ♡</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>I LOVE YOU ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>I LOVE YOU ♡</span></div>
+    <div class="love-rain-column rain-two"><span>YOU ARE MY SUNSHINE</span><span>I LOVE YOU ♡</span><span>MY FAVORITE PERSON</span><span>ALWAYS BY YOUR SIDE</span><span>I LOVE YOU ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>ALWAYS BY YOUR SIDE</span><span>I LOVE YOU ♡</span></div>
+    <div class="love-rain-column rain-three"><span>ALWAYS BY YOUR SIDE</span><span>YOU MAKE LIFE BRIGHTER</span><span>I LOVE YOU ♡</span><span>MY FAVORITE PERSON</span><span>YOU ARE MY SUNSHINE</span><span>I LOVE YOU ♡</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span></div>
+    <div class="love-rain-column rain-four"><span>MY DEAREST SONYA ♡</span><span>I LOVE YOU</span><span>YOU MAKE ME SMILE</span><span>MY FAVORITE PERSON</span><span>ALWAYS AND FOREVER</span><span>I LOVE YOU ♡</span><span>YOU ARE MY SUNSHINE</span><span>MY DEAREST SONYA ♡</span></div>
+    <div class="love-rain-column rain-five"><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>I LOVE YOU ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>MY DEAREST SONYA ♡</span><span>I LOVE YOU</span><span>ALWAYS AND FOREVER</span><span>YOU MAKE ME SMILE</span></div>
+    <div class="love-rain-column rain-six"><span>I LOVE YOU ♡</span><span>YOU MAKE ME SMILE</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>ALWAYS AND FOREVER</span><span>I LOVE YOU</span><span>YOU ARE MY SUNSHINE</span><span>MY DEAREST SONYA ♡</span></div>
+    <div class="love-rain-column rain-seven"><span>MY FAVORITE PERSON</span><span>YOU ARE MY SUNSHINE</span><span>I LOVE YOU ♡</span><span>ALWAYS BY YOUR SIDE</span><span>MY DEAREST SONYA ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>I LOVE YOU</span><span>ALWAYS AND FOREVER</span></div>
+  </div>
+  <div class="inner ending-inner">
+    <div class="kicker">AND THIS IS JUST THE BEGINNING</div>
+    <h2>Наша история<br><span>продолжается ♡</span></h2>
+    <div class="subtitle">Спасибо, что ты есть</div>
+    <button class="cta" id="restart">↺ &nbsp; Пересмотреть историю</button>
+  </div>
+</section>
+
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button id="closeLightbox" aria-label="Close">×</button>
+  <img id="lightboxImage" alt="Открытая фотография">
+</div>
+
+<button class="back" id="backBtn" style="display:none">← НАЗАД</button>
+
+<div class="music-dock">
+  <audio id="birthdayMusic" src="assets/music.mp3" loop preload="none"></audio>
+  <div class="music-card"><span>♫ Resonance × Do Ya Like</span><button class="music-toggle" id="musicToggle" type="button" aria-label="Выключить музыку">Ⅱ</button></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
