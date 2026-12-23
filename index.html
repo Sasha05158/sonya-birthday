@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17121d">
+<title>Your Special Day · Sonya</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="intro-video" id="introVideo">
+  <video id="introClip" playsinline preload="auto" src="assets/intro.mp4"></video>
+  <div class="intro-shade"></div>
+  <button class="intro-sound" id="introSound" type="button">Начать видео ▶</button>
+</div>
+<div id="ambient"><div class="glow"></div><div class="glow"></div><div class="glow"></div><div id="stars"></div></div>
+<div class="progress" id="progress"></div><div class="step-label" id="stepLabel">01 / 05</div>
+<main>
+<section class="scene active" data-title="Your Special Day"><span class="decor d1">♡</span><span class="decor d2">✧</span><span class="decor d3">୨୧</span><span class="decor d4">♡</span>
+<div class="inner"><div class="kicker">a little love letter for you</div><h1>Your<br><span>Special Day</span></h1><div class="subtitle">Created with love, just for you</div><div class="rule"></div><button class="cta next">✧ &nbsp; Читать поздравление &nbsp; ✧</button></div></section>
+<section class="scene letter-scene" data-title="A Letter For You"><div class="inner"><div class="kicker">from me, with all my love</div><h2>Happy Birthday</h2><div class="letter"><div class="to">To my dearest Sonya ♡</div><div id="letterText"><p>Даже не знаю, что написать, казалось бы, мы уже столько раз поздравляли друг друга, но я всё равно каждый раз удивляюсь, насколько же много в тебе всего прекрасного. Сколько в тебе доброты, искренности, тепла и той самой особенности, за которую тебя невозможно не ценить.</p><p>Пусть в твоей жизни будет как можно больше поводов улыбаться, приятных неожиданностей, счастливых моментов и людей, рядом с которыми ты всегда сможешь быть собой. Желаю тебе крепкого здоровья (больше никаких ветрянок и прочей херни), побольше спокойных, счастливых дней.</p><p>Знаешь, я давно тебя не видела и, если честно, уже очень скучаю. И мне немного жаль, что тогда я говорила тебе не приезжать, потому что мне хотелось личного пространства. Сейчас, оглядываясь назад, понимаю, что, наверное, хотела бы провести с тобой больше времени, побольше пообщаться, посмеяться и просто побыть вместе. Иногда начинаешь ценить такие моменты ещё сильнее, когда понимаешь, как давно их не было.</p><p>Я очень рада, что ты есть в моей жизни. Надеюсь, впереди у нас будет ещё много совместных общажных дней, разговоров и воспоминаний. С днём рождения тебя! Крепко-крепко обнимаю и желаю тебе всего самого лучшего! 🤍</p></div></div><button class="cta next">Продолжить нашу историю &nbsp; →</button></div></section>
+
+<section class="scene" data-title="Our Memories">
+  <div class="inner">
+    <div class="kicker">a tiny world captured in love</div>
+    <h2>Our Memories</h2>
+
+    <div class="gallery" id="photoGallery">
+
+      <figure><img src="assets/gallery/memory-01.jpg" alt="Наше воспоминание 1" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-02.jpg" alt="Наше воспоминание 2" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-03.jpg" alt="Наше воспоминание 3" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-04.jpg" alt="Наше воспоминание 4" loading="lazy"></figure>
+
+      <div class="gallery-caption">
+        Мы в детстве ♡
+        <small>маленькие, смешные и уже неразлучные</small>
+      </div>
+
+      <figure><img src="assets/gallery/memory-05.jpg" alt="Наше воспоминание 5" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-06.jpg" alt="Наше воспоминание 6" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-07.jpg" alt="Наше воспоминание 7" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-08.jpg" alt="Наше воспоминание 8" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-09.jpg" alt="Наше воспоминание 9" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-10.jpg" alt="Наше воспоминание 10" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-11.jpg" alt="Наше воспоминание 11" loading="lazy"></figure>
+      <figure><img src="assets/gallery/memory-12.jpg" alt="Наше воспоминание 12" loading="lazy"></figure>
+
+    </div>
+
+    <div class="gallery-caption">
+      И столько всего впереди ♡
+      <small>наши моменты, которые хочется хранить</small>
+    </div>
+
+    <button class="cta next">Следующее воспоминание &nbsp; →</button>
+  </div>
+</section>
+
+<section class="scene" data-title="Together Since">
+  <div class="inner">
+    <div class="kicker">ONE DATE, OUR STORY</div>
+    <div class="memory-calendar" id="memoryCalendar">
+      <div class="calendar-month">Декабрь <span>2007</span></div>
+      <div class="calendar-grid calendar-week"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span></div>
+      <div class="calendar-grid calendar-days" id="calendarDays"></div>
+      <p class="calendar-hint">Нажми на сердечко ♡</p>
+    </div>
+    <div class="counter-reveal" id="counterReveal" hidden>
+      <h2>Us, always</h2>
+      <div class="subtitle">Мы вместе уже…</div>
+      <div class="counter-card"><div class="digits" id="digits"></div><div class="subtitle">С 24 декабря 2007 года · и навсегда вместе ♡</div></div>
+      <div class="subtitle">Happy 19th Birthday, Sonya</div>
+      <button class="cta next">Дальше к фактам &nbsp; →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene facts-scene" data-title="10 невероятных фактов">
+  <div class="inner facts-inner">
+    <header class="facts-heading"><strong>10</strong><div>Невероятных<br>фактов <span>о тебе</span></div></header>
+    <div class="facts-grid">
+      <article class="fact"><b>01</b><p>С тобой можно быть собой, не бояться осуждения и неловких пауз.</p></article>
+      <article class="fact"><b>02</b><p>Ты умеешь слушать. После разговора с тобой становится легче, даже если ты ничего не советовала.</p></article>
+      <article class="fact"><b>03</b><p>У тебя золотое чувство юмора и талант поднять настроение даже в хаосе.</p></article>
+      <article class="fact"><b>04</b><p>Ты умеешь быть доброй и твёрдой, любить других и не забывать о себе.</p></article>
+      <article class="fact"><b>05</b><p>Ты видишь во мне больше, чем я сама. Рядом с тобой я сильнее верю в себя.</p></article>
+      <article class="fact"><b>06</b><p>Ты помнишь мелочи: что я рассказывала, что люблю и что для меня важно. Это дорогого стоит.</p></article>
+      <article class="fact"><b>07</b><p>Даже если мы долго не видимся, между нами нет неловкости — будто виделись вчера.</p></article>
+      <article class="fact"><b>08</b><p>С тобой можно смеяться до боли в животе, даже если шутка совсем не удалась.</p></article>
+      <article class="fact"><b>09</b><p>У нас редкий дар — понимать друг друга даже на расстоянии.</p></article>
+      <article class="fact"><b>10</b><p>Каждая минута с тобой особенная. Люблю тебя!</p></article>
+    </div>
+    <button class="cta next">Продолжить нашу историю &nbsp; →</button>
+  </div>
+</section>
+
+<section class="scene star-chart-scene" data-title="Звёздная карта">
+  <div class="inner star-chart-inner">
+    <div class="kicker">A SKY JUST FOR YOU</div>
+    <h2>Вот так расположились звёзды<br><span>в твой день рождения</span></h2>
+    <div class="star-chart-wrap" aria-label="Декоративная карта звёздного неба с созвездиями">
+      <svg id="birthdaySky" class="birthday-sky" viewBox="0 0 640 640" role="img" aria-label="Звёздная карта с созвездиями и сияющими звёздами"></svg>
+    </div>
+    <p class="star-chart-date">24 декабря 2007 года</p>
+    <div class="sky-scroll-hint" aria-hidden="true"><span>Прокрути вниз</span><b>↓</b></div>
+  </div>
+  <div class="sky-note-panel">
+    <span class="sky-moon" aria-hidden="true"></span>
+    <span class="shooting-star" aria-hidden="true"></span>
+    <div class="note-sparkles" aria-hidden="true"></div>
+    <div class="sky-nebula" aria-hidden="true"></div>
+    <svg class="sky-grain" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 100 100"><filter id="grainFilter"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="12"/></filter><rect width="100" height="100" filter="url(#grainFilter)"/></svg>
+    <svg class="sky-walkers" viewBox="0 0 360 330" aria-hidden="true">
+      <defs>
+        <linearGradient id="coatWarm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b6c65"/><stop offset=".5" stop-color="#765b60"/><stop offset="1" stop-color="#4d4858"/></linearGradient>
+        <linearGradient id="coatRose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f7477"/><stop offset=".5" stop-color="#6d626f"/><stop offset="1" stop-color="#434b62"/></linearGradient>
+        <linearGradient id="winterTrousers" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#303a52"/><stop offset=".5" stop-color="#52617e"/><stop offset="1" stop-color="#252d42"/></linearGradient>
+      </defs>
+      <path class="walker-shadow" d="M129 251q-18 17-23 45l16-4 19-32m24-8q15 18 19 42l-15-3-15-32m73-30q-14 18-16 37l11-3 18-28"/>
+      <!-- Quiet, back-facing silhouettes with aligned feet and winter coats. -->
+      <g class="girl-one">
+        <path class="walker-hair hair-one" d="M128 132q-3-17 4-26 7-10 19-9 14 1 18 13 4 11 0 25l-4 24-8 5-24-8z"/>
+        <path class="walker-neck" d="M141 129h12v16h-12z"/>
+        <path class="walker-coat-one" d="M132 143q5-7 15-7t16 8q5 8 7 24l7 46q-19 12-50 2l1-50q0-16 4-23z"/>
+        <path class="walker-scarf" d="M137 140q10 6 19 0l3 9q-12 7-23 0z"/>
+        <path class="walker-arm" d="M133 151q-8 12-7 31l5 18m33-48q8 12 9 29l-3 17"/>
+        <path class="walker-coat-detail" d="M148 151l1 55m-13-23h27m-25 12h24"/>
+        <path class="walker-leg-one" d="M132 212l-1 47 12 1 7-44 4 44h12l-2-48q-15 5-32 0z"/>
+        <path class="walker-boot" d="M130 256l13 1 4 9q-11 5-22 0zm24 0h12l5 9q-10 5-19 0z"/>
+      </g>
+      <g class="girl-two">
+        <path class="walker-hair hair-two" d="M186 128q-4-16 3-26 7-11 19-11 13 0 18 11 5 11 1 27l-4 22-8 7-24-11z"/>
+        <path class="walker-neck" d="M198 126h12v17h-12z"/>
+        <path class="walker-coat-two" d="M190 141q6-7 15-7 10 0 16 8 5 9 6 23l5 48q-20 12-51 2l1-49q1-17 8-25z"/>
+        <path class="walker-scarf scarf-two" d="M194 138q10 6 19 0l3 9q-12 7-23 0z"/>
+        <path class="walker-arm" d="M190 151q-8 12-9 30l5 20m34-48q8 12 8 29l-3 17"/>
+        <path class="walker-coat-detail" d="M205 150v56m-14-22h27m-26 12h25"/>
+        <path class="walker-leg-two" d="M190 211l-1 48h12l7-45 4 45h12l-2-49q-15 5-32 1z"/>
+        <path class="walker-boot" d="M188 256h13l4 9q-11 5-22 0zm24 0h12l5 9q-10 5-19 0z"/>
+      </g>
+    </svg>
+    <div class="sky-note-content">
+      <p class="sky-quote">Посмотри, сегодня звёзды ярче, чем вчера.</p>
+      <button class="cta next">К торту &nbsp; →</button>
+    </div>
+  </div>
+</section>
+<section class="scene" data-title="A Moment For You">
+  <div class="inner">
+    <div class="kicker">make a wish, Sonya</div>
+    <h2>Торт для тебя</h2>
+
+    <div class="cake-stage" id="cakeStage" aria-label="Праздничный торт со свечами">
+      <div class="cake-glow"></div>
+      <div class="cake">
+        <div class="candles" id="candles"></div>
+        <div class="ogre-ears" aria-hidden="true"><i></i><i></i></div>
+        <div class="tier tier-top"><i class="icing-drip"></i></div>
+        <div class="tier tier-middle"><i class="icing-drip"></i><span class="ogre-face"><i class="eye left"></i><i class="eye right"></i><i class="nose"></i><i class="smile"></i></span></div>
+        <div class="tier tier-bottom"><i class="icing-drip"></i></div>
+        <div class="cake-plate"></div>
+      </div>
+      <div class="cake-sparkles">✧　♡　✧</div>
+    </div>
+    <p class="cake-hint" id="cakeHint">Загадай желание и задуй свечи ♡</p>
+    <button class="cta blow-button" id="blowCandles" aria-label="Нажмите и удерживайте, чтобы задуть свечи"><span class="blow-progress" id="blowProgress"></span><span class="blow-label">Удерживай, чтобы задуть</span></button>
+    <button class="cta relight" id="relightCandles" hidden>Зажечь снова ✨</button>
+
+    <button class="cta next">И напоследок &nbsp; →</button>
+  </div>
+</section>
+
+
+<section class="scene ending-scene" data-title="Our Story">
+  <div class="love-rain" aria-hidden="true">
+    <div class="love-rain-column rain-one"><span>I LOVE YOU ♡</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>I LOVE YOU ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>I LOVE YOU ♡</span></div>
+    <div class="love-rain-column rain-two"><span>YOU ARE MY SUNSHINE</span><span>I LOVE YOU ♡</span><span>MY FAVORITE PERSON</span><span>ALWAYS BY YOUR SIDE</span><span>I LOVE YOU ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>ALWAYS BY YOUR SIDE</span><span>I LOVE YOU ♡</span></div>
+    <div class="love-rain-column rain-three"><span>ALWAYS BY YOUR SIDE</span><span>YOU MAKE LIFE BRIGHTER</span><span>I LOVE YOU ♡</span><span>MY FAVORITE PERSON</span><span>YOU ARE MY SUNSHINE</span><span>I LOVE YOU ♡</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span></div>
+    <div class="love-rain-column rain-four"><span>MY DEAREST SONYA ♡</span><span>I LOVE YOU</span><span>YOU MAKE ME SMILE</span><span>MY FAVORITE PERSON</span><span>ALWAYS AND FOREVER</span><span>I LOVE YOU ♡</span><span>YOU ARE MY SUNSHINE</span><span>MY DEAREST SONYA ♡</span></div>
+    <div class="love-rain-column rain-five"><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>I LOVE YOU ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>MY DEAREST SONYA ♡</span><span>I LOVE YOU</span><span>ALWAYS AND FOREVER</span><span>YOU MAKE ME SMILE</span></div>
+    <div class="love-rain-column rain-six"><span>I LOVE YOU ♡</span><span>YOU MAKE ME SMILE</span><span>ALWAYS BY YOUR SIDE</span><span>MY FAVORITE PERSON</span><span>ALWAYS AND FOREVER</span><span>I LOVE YOU</span><span>YOU ARE MY SUNSHINE</span><span>MY DEAREST SONYA ♡</span></div>
+    <div class="love-rain-column rain-seven"><span>MY FAVORITE PERSON</span><span>YOU ARE MY SUNSHINE</span><span>I LOVE YOU ♡</span><span>ALWAYS BY YOUR SIDE</span><span>MY DEAREST SONYA ♡</span><span>YOU MAKE LIFE BRIGHTER</span><span>I LOVE YOU</span><span>ALWAYS AND FOREVER</span></div>
+  </div>
+  <div class="inner ending-inner">
+    <div class="kicker">AND THIS IS JUST THE BEGINNING</div>
+    <h2>Наша история<br><span>продолжается ♡</span></h2>
+    <div class="subtitle">Спасибо, что ты есть</div>
+    <button class="cta" id="restart">↺ &nbsp; Пересмотреть историю</button>
+  </div>
+</section>
+
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button id="closeLightbox" aria-label="Close">×</button>
+  <img id="lightboxImage" alt="Открытая фотография">
+</div>
+
+<button class="back" id="backBtn" style="display:none">← НАЗАД</button>
+
+<div class="music-dock">
+  <audio id="birthdayMusic" src="assets/music.mp3" loop preload="none"></audio>
+  <div class="music-card"><span>♫ Resonance × Do Ya Like</span><button class="music-toggle" id="musicToggle" type="button" aria-label="Выключить музыку">Ⅱ</button></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
